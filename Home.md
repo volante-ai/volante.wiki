@@ -5,5 +5,5 @@
 <img src="http://www.marksign.net/wp-content/uploads/2016/05/chrome.jpg" width="20">[Chromeリモートデスクトップ](https://chrome.google.com/webstore/detail/chrome-remote-desktop/gbchcmhmhahfdphkhkmpfmihenigjmpp?hl=ja)
 
 ## 学習
-<img src="https://www.udemy.com/staticx/udemy/images/v6/logo-coral.svg" height="15"> [Udemy](https://www.udemy.com/)
+<img src="https://www.udemy.com/staticx/udemy/images/v6/logo-coral.svg" height="15"> [Udemy](https://www.udemy.com/)  
 <img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Coursera_logo.PNG" height="15"> [Coursera](https://www.coursera.org/?newQueryParams=%5Bobject+Object%5D)
