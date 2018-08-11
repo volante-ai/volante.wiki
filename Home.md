@@ -5,4 +5,4 @@
 <img src="http://www.marksign.net/wp-content/uploads/2016/05/chrome.jpg" width="20">[Chromeリモートデスクトップ](https://chrome.google.com/webstore/detail/chrome-remote-desktop/gbchcmhmhahfdphkhkmpfmihenigjmpp?hl=ja)
 
 ## 学習
-<img src="https://www.udemy.com/staticx/udemy/images/v6/logo-coral.svg" width="15">[Udemy](https://www.udemy.com/)
+<img src="https://www.udemy.com/staticx/udemy/images/v6/logo-coral.svg" height="15">[Udemy](https://www.udemy.com/)
