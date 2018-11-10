@@ -3,3 +3,6 @@
 2. [Tools](https://github.com/volante-ai/volante/wiki/Tools)
 3. [Web scraping](https://github.com/volante-ai/volante/wiki/Web-scraping)
 4. [Database Design](https://github.com/volante-ai/volante/wiki/Database-Design)
+
+---
+<img src="https://raw.githubusercontent.com/wiki/volante-ai/volante/image/work_image.png" width="15">
